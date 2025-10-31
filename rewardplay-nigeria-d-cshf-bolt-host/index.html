@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff; /* Fundo branco */
+            color: #4b0026; /* Texto vinho escuro */
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 60px 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(75,0,38,0.2);
+            max-width: 400px;
+            width: 90%;
+            transition: transform 0.3s ease;
+            border: 2px solid #800000; /* Borda vinho */
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #800000; /* Título vinho */
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background-color: #800000; /* Botão vinho */
+            color: #ffffff;
+            border: none;
+            padding: 15px 35px;
+            font-size: 18px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(128,0,0,0.3);
+        }
+
+        button:hover {
+            background-color: #4b0026; /* Vinho escuro no hover */
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(75,0,38,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+       <h1>Thank You!</h1>
+<p>Your payment was successful.</p>
+<button id="enterButton">Enter</button>
+    </div>
+
+    <!-- Espaço para pixel de rastreamento -->
+    <script>
+        // Exemplo de pixel de venda (Meta/Facebook Pixel)
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '24139040592442690'); // Substitua pelo seu ID do pixel
+        fbq('track', 'Purchase');
+    </script>
+
+    <script>
+        // Redirecionamento ao clicar no botão
+        const enterButton = document.getElementById('enterButton');
+        enterButton.addEventListener('click', function() {
+            const link = "https://rewardplay-nigeria-p-l32r.bolt.host/"; // Coloque seu link aqui
+            window.location.href = link;
+        });
+    </script>
+</body>
+</html>
